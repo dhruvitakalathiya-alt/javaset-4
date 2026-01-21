@@ -1,0 +1,8 @@
+.box{
+    height: 100px;
+    weight: 100px;
+    border: 1px soild black;
+    margin: 5px;
+    text-align: center;
+    background-color: aquamarine;
+}
